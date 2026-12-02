@@ -1,9 +1,10 @@
 /**
  * Limited Workmanship Warranty configuration.
- * Set WARRANTY_EFFECTIVE_DATE after business-owner approval (e.g. 'January 15, 2027').
- * Leave null until approved — do not publish a date without owner confirmation.
+ * Original warranty commencement: July 8, 2026.
+ * Policy documentation last updated: December 2, 2026.
  */
-export const WARRANTY_EFFECTIVE_DATE = null;
+export const WARRANTY_ORIGINAL_EFFECTIVE_DATE = 'July 8, 2026';
+export const WARRANTY_POLICY_LAST_UPDATED = 'December 2, 2026';
 
 export const LEGAL_ENTITY = 'MasonJBall Enterprises LLC';
 export const DBA_NAME = 'Ball Bros Screens';

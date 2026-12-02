@@ -1083,16 +1083,12 @@ footer a:hover { color: var(--copper); }
   margin-bottom: .75rem;
 }
 .warranty-legal-note,
-.warranty-summary-note,
-.warranty-flag {
+.warranty-summary-note {
   font-size: .9rem;
   background: var(--tan);
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: 14px 16px;
-}
-.warranty-flag {
-  background: #f8f1e8;
 }
 .warranty-steps {
   margin-bottom: 1.2rem;

@@ -2,7 +2,8 @@ import SEO from '../components/SEO';
 import PageHero from '../components/PageHero';
 import { SITE } from '../data/site';
 import {
-  WARRANTY_EFFECTIVE_DATE,
+  WARRANTY_ORIGINAL_EFFECTIVE_DATE,
+  WARRANTY_POLICY_LAST_UPDATED,
   LEGAL_ENTITY,
   DBA_NAME,
   COVERED_ITEMS,
@@ -37,10 +38,6 @@ function CoverageList({ items, variant }) {
 }
 
 export default function Warranty() {
-  const effectiveLabel = WARRANTY_EFFECTIVE_DATE
-    ? WARRANTY_EFFECTIVE_DATE
-    : 'Pending business-owner approval before publication';
-
   return (
     <>
       <SEO
@@ -59,13 +56,16 @@ export default function Warranty() {
         <section className="section bg-white" aria-labelledby="warranty-intro-heading">
           <div className="container warranty-content">
             <p className="warranty-effective">
-              <strong>Effective date:</strong> {effectiveLabel}
+              <strong>Original Warranty Effective Date:</strong> {WARRANTY_ORIGINAL_EFFECTIVE_DATE}
+            </p>
+            <p className="warranty-effective">
+              <strong>Policy Last Updated:</strong> {WARRANTY_POLICY_LAST_UPDATED}
             </p>
             <p className="warranty-legal-note">
-              This policy is intended to apply prospectively to applicable customer agreements
-              entered into after its effective date. Existing customer agreements remain subject to
-              their original applicable terms and legal requirements. This page is provided for
-              customer information and is flagged for legal review before publication.
+              This policy outlines the scope, coverage, exclusions, and claim procedures associated
+              with the Ball Bros Screens one-year limited workmanship warranty. Existing customer
+              agreements remain subject to their original applicable warranty terms and applicable
+              Arizona and federal law.
             </p>
 
             <h2 id="warranty-intro-heading">Our Commitment</h2>
@@ -328,12 +328,11 @@ export default function Warranty() {
               costs not covered by the applicable manufacturer warranty or workmanship warranty
               must be communicated before chargeable work is authorized.
             </p>
-            <p className="warranty-flag">
-              <strong>Note for review:</strong> This site does not currently publish specific
-              manufacturer warranty periods, claim procedures, or coverage guarantees for Textilene
-              (or other) mesh products. Do not treat this page as stating any specific manufacturer
-              term length or coverage schedule until verified with the applicable manufacturer
-              documentation and approved by the business owner.
+            <p>
+              Specific manufacturer warranty terms vary by mesh product and are administered
+              according to the manufacturer&apos;s applicable warranty documentation. This policy
+              does not independently establish manufacturer coverage periods, claim deadlines, or
+              guarantee schedules.
             </p>
 
             <h2 id="claims-heading">Warranty Claim Process</h2>
