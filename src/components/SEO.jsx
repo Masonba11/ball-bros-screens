@@ -1,23 +1,32 @@
 import { Helmet } from 'react-helmet-async';
 import { SITE } from '../data/site';
 
-export default function SEO({ title, description, path = '/', jsonLd, noindex = false }) {
+export default function SEO({
+  title,
+  description,
+  path = '/',
+  jsonLd,
+  noindex = false,
+  robots,
+}) {
   const fullTitle = title.includes(SITE.name) ? title : `${title} | ${SITE.name}`;
   const canonical = `${SITE.domain}${path === '/' ? '/' : path}`;
   const ogImage = `${SITE.domain}${SITE.ogImage}`;
+  const robotsContent = robots ?? (noindex ? 'noindex, nofollow' : null);
+  const isNoindex = Boolean(robotsContent?.includes('noindex'));
 
   return (
     <Helmet>
       <title>{fullTitle}</title>
       <meta name="description" content={description} />
-      {noindex ? (
-        <meta name="robots" content="noindex, nofollow" />
+      {robotsContent ? (
+        <meta name="robots" content={robotsContent} />
       ) : (
         <link rel="canonical" href={canonical} />
       )}
       <meta property="og:title" content={fullTitle} />
       <meta property="og:description" content={description} />
-      {!noindex && <meta property="og:url" content={canonical} />}
+      {!isNoindex && <meta property="og:url" content={canonical} />}
       <meta property="og:type" content="website" />
       <meta property="og:image" content={ogImage} />
       <meta property="og:image:width" content={String(SITE.ogImageWidth)} />

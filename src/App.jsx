@@ -12,6 +12,7 @@ const Installation = lazy(() => import('./pages/Installation'));
 const Calculator = lazy(() => import('./pages/Calculator'));
 const CityPage = lazy(() => import('./pages/CityPage'));
 const ThankYou = lazy(() => import('./pages/ThankYou'));
+const Warranty = lazy(() => import('./pages/Warranty'));
 const QueenCreekLp = lazy(() => import('./pages/QueenCreekLp'));
 const NotFound = lazy(() => import('./pages/NotFound'));
 
@@ -27,6 +28,7 @@ export default function App() {
           <Route path="about" element={<About />} />
           <Route path="contact" element={<Contact />} />
           <Route path="thank-you" element={<ThankYou />} />
+          <Route path="warranty" element={<Warranty />} />
           <Route path="service-areas" element={<ServiceAreas />} />
           <Route path="solar-screen-installation" element={<Installation />} />
           <Route path="calculator" element={<Calculator />} />

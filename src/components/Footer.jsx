@@ -57,7 +57,15 @@ export default function Footer() {
 
         <div className="footer-bottom">
           <span>&copy; {new Date().getFullYear()} {SITE.name}. All rights reserved.</span>
-          <span>ROC {SITE.roc} · {SITE.hostname} · East Valley Solar Screen Installation</span>
+          <span className="footer-bottom-meta">
+            <span>ROC {SITE.roc} · {SITE.hostname} · East Valley Solar Screen Installation</span>
+            <span className="footer-bottom-sep" aria-hidden="true">
+              ·
+            </span>
+            <Link to="/warranty" className="footer-legal-link">
+              Limited Workmanship Warranty
+            </Link>
+          </span>
         </div>
       </div>
     </footer>
