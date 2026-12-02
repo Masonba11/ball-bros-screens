@@ -2,8 +2,7 @@ import SEO from '../components/SEO';
 import PageHero from '../components/PageHero';
 import { SITE } from '../data/site';
 import {
-  WARRANTY_ORIGINAL_EFFECTIVE_DATE,
-  WARRANTY_POLICY_LAST_UPDATED,
+  WARRANTY_EFFECTIVE_DATE,
   LEGAL_ENTITY,
   DBA_NAME,
   COVERED_ITEMS,
@@ -56,16 +55,13 @@ export default function Warranty() {
         <section className="section bg-white" aria-labelledby="warranty-intro-heading">
           <div className="container warranty-content">
             <p className="warranty-effective">
-              <strong>Original Warranty Effective Date:</strong> {WARRANTY_ORIGINAL_EFFECTIVE_DATE}
-            </p>
-            <p className="warranty-effective">
-              <strong>Policy Last Updated:</strong> {WARRANTY_POLICY_LAST_UPDATED}
+              <strong>Effective Date:</strong> {WARRANTY_EFFECTIVE_DATE}
             </p>
             <p className="warranty-legal-note">
               This policy outlines the scope, coverage, exclusions, and claim procedures associated
-              with the Ball Bros Screens one-year limited workmanship warranty. Existing customer
-              agreements remain subject to their original applicable warranty terms and applicable
-              Arizona and federal law.
+              with the Ball Bros Screens one-year limited workmanship warranty. Customer agreements
+              remain subject to their original applicable warranty terms and applicable Arizona and
+              federal law.
             </p>
 
             <h2 id="warranty-intro-heading">Our Commitment</h2>

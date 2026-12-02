@@ -1,10 +1,8 @@
 /**
  * Limited Workmanship Warranty configuration.
- * Original warranty commencement: July 8, 2026.
- * Policy documentation last updated: December 2, 2026.
+ * Effective date: July 8, 2026.
  */
-export const WARRANTY_ORIGINAL_EFFECTIVE_DATE = 'July 8, 2026';
-export const WARRANTY_POLICY_LAST_UPDATED = 'December 2, 2026';
+export const WARRANTY_EFFECTIVE_DATE = 'July 8, 2026';
 
 export const LEGAL_ENTITY = 'MasonJBall Enterprises LLC';
 export const DBA_NAME = 'Ball Bros Screens';
